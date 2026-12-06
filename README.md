@@ -5,7 +5,7 @@ hi there im sal
 ## i do rps with those that are 18+ only as i am 23 (i usually only appear in the 18+ server so this shouldnt be a problem)
 ## interactions are always welcome (unless i have dniu [name here] or dniuf) this also includes whispers(i usually am off tab so this is preferred so i can get back to you when i can), hugs, and cuddles if you want
 ## also if you could please just call me sal no need for smolsal </3 this is specifically when we are out of roleplay (when out of roleplay i will use parentheses like this "(") or "//" only sometimes though as sometimes i forget. i am mostly in character especially with leona
-## taken irl and not looking
+## taken and not looking
 ## you can hide behind me if you need to and i can cover you if im not with my friends
 ## currently not accepting party invitations unless we are close
 ## please do not call me pooks/pookie unless we are close friends </3
